@@ -1,12 +1,19 @@
 [project]
-name = "mcp-personal"
+name = "iflow-mcp_dashed_mcp-personal"
 version = "0.1.0"
-description = "Add your description here"
+description = "Collection of Personal MCP Servers for file search, fuzzy search, and SQLite operations"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
     "mcp>=0.1.0",
 ]
+
+[project.scripts]
+mcp-personal = "mcp_sqlite_server"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
 
 [project.optional-dependencies]
 dev = [
